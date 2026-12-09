@@ -1,0 +1,8 @@
+Customer Analytics - Executive Summary
+Generated: 2026-12-09 16:09
+
+Total Customers: 4,338
+Total Revenue: £8,887,208.89
+At-Risk Customers: 468
+Revenue at Risk: £799,312.53
+Returning Customer Revenue Share: 75%
