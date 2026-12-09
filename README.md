@@ -95,9 +95,9 @@ Customer-Analytics/
 ## How to Run
 
 ```bash
-git clone https://github.com/oshi-b-s/customer-analytics.git
-cd customer-analytics
-pip install pandas matplotlib seaborn
+git clone https://github.com/CoderPrathamesh/Customer-Analytics.git
+cd Customer-Analytics
+pip install pandas numpy matplotlib seaborn plotly
 python customer_analytics.py
 ```
 
